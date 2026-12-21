@@ -36,7 +36,7 @@ Manufacturing companies, specifically in sectors such as:
 - Enable real-time monitoring and remote control.
 - Reduce energy consumption by optimizing processes.
 
-![Smart Manufacturing](smart-manufacturing.jpg)
+![Smart Manufacturing](smart-manufacturing.png)
 
 ---
 
@@ -93,7 +93,7 @@ This system helps reduce downtime, improve productivity, and optimize energy con
 - Suitable for general technical questions.
 - Saves time in prompt preparation.
 
-![Zero Shot Prompting](zero-shot-prompting.jpg)
+![Zero Shot Prompting](zero-shot-prompting.png)
 
 ---
 
@@ -138,7 +138,7 @@ Provide the classification and a suitable recommendation."
 - Produces outputs in the expected format.
 - Useful for equipment classification.
 
-![Few Shot Prompting](few-shot-prompting.jpg)
+![Few Shot Prompting](few-shot-prompting.png)
 
 ---
 
@@ -185,7 +185,7 @@ Implementing an IoT-based predictive maintenance system can help reduce unexpect
 - Improves understanding of technical processes.
 - Useful for decision-making.
 
-![Chain of Thought Prompting](chain-of-thought-prompting.jpg)
+![Chain of Thought Prompting](chain-of-thought-prompting.png)
 
 ---
 
@@ -233,7 +233,7 @@ Sensor data is analysed to identify abnormal operating conditions and predict po
 - Improves relevance to the target industry.
 - Useful for technical planning.
 
-![Persona Pattern](persona-pattern.jpg)
+![Persona Pattern](persona-pattern.png)
 
 ---
 
@@ -269,7 +269,7 @@ To design an effective smart manufacturing system, the following information is 
 - Improves prompt quality.
 - Useful for project planning and system design.
 
-![Reverse Prompting](reverse-prompting.jpg)
+![Reverse Prompting](reverse-prompting.png)
 
 ---
 
@@ -314,7 +314,7 @@ flowchart TD
 - Improves understanding of workflows.
 - Useful for system architecture and process design.
 
-![Graph Prompting](graph-prompting.jpg)
+![Graph Prompting](graph-prompting.png)
 
 ---
 
@@ -353,7 +353,7 @@ A customized IoT-based predictive maintenance solution with suitable sensors, em
 - Improves response relevance.
 - Useful for customized industrial solutions.
 
-![Active Prompting](active-prompting.pg)
+![Active Prompting](active-prompting.png)
 
 ---
 
